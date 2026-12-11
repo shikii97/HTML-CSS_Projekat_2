@@ -7,6 +7,12 @@
 body {
   background-color: black;
   color: white;
+  font-family: "Hanken Grotesk", sans-serif;
+}
+
+a {
+  color: white;
+  text-decoration: none;
 }
 
 header {
@@ -16,4 +22,20 @@ header {
 .main-navigation {
   display: flex;
   justify-content: space-between;
+}
+
+.main-navigation nav {
+  display: flex;
+  gap: 40px;
+  border: 1px solid #1c1c1c;
+  padding: 15px 50px;
+  border-radius: 30px;
+}
+
+.main-navigation nav a {
+  transition: 0.4s;
+}
+
+.main-navigation nav a:hover {
+  color: #1f8053;
 }
